@@ -6,6 +6,11 @@
   "author": "MASS4",
   "license": "MPL-2.0",
   "categories": ["turian:simulation"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Game Saves: Versioned slots with atomic file writes" }
+    ]
+  },
   "roles": {
     "source": "Brick~/Source",
     "tests": "Brick~/Tests",
